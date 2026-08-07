@@ -1,0 +1,1185 @@
+/* =========================
+   IMPORTAÇÃO
+========================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    font-family:"Inter",sans-serif;
+    overflow-x:hidden;
+}
+
+img{
+    display:block;
+    max-width:100%;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    width:100%;
+    height:90px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 8%;
+
+    border-bottom:1px solid #222;
+
+    position:sticky;
+    top:0;
+
+    background:#000;
+
+    z-index:999;
+}
+
+header img{
+    width:90px;
+}
+
+nav ul{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+nav a{
+
+    color:#fff;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:#d4d4d4;
+
+}
+
+.btnExp{
+
+    margin-left:35px;
+
+}
+
+.btnExp a{
+
+    border:1px solid #fff;
+
+    padding:13px 20px;
+
+    border-radius:6px;
+
+}
+
+.btnExp a:hover{
+
+    background:#fff;
+    color:#000;
+
+}
+
+.menu-btn{
+
+    display:none;
+
+}
+
+/* =========================
+   HERO
+========================= */
+
+.inicio{
+
+    width:min(1200px,90%);
+    margin:auto;
+
+    padding:120px 0;
+
+}
+
+.listText{
+
+    display:flex;
+
+    gap:25px;
+
+    margin-bottom:30px;
+
+    color:#bdbdbd;
+
+    letter-spacing:1px;
+
+}
+
+.inicio h1{
+
+    font-size:clamp(40px,6vw,68px);
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+}
+
+.inicio p{
+
+    color:#cfcfcf;
+
+    font-size:18px;
+
+    line-height:1.7;
+
+    max-width:700px;
+
+    margin-bottom:45px;
+
+}
+
+.btns-inicio{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.btns-inicio a{
+
+    padding:15px 22px;
+
+    border-radius:6px;
+
+    transition:.3s;
+
+}
+
+.a1{
+
+    background:#fff;
+
+    color:#000;
+
+}
+
+.a1:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.a2{
+
+    border:1px solid #fff;
+
+    color:#fff;
+
+}
+
+.a2:hover{
+
+    background:#fff;
+
+    color:#000;
+
+}
+
+/* =========================
+ BENEFÍCIOS
+========================= */
+
+.listOne{
+
+    width:100%;
+
+    background:#0d0d0d;
+
+    border-top:1px solid #252525;
+
+    border-bottom:1px solid #252525;
+
+}
+
+.listOne ul{
+
+    width:min(1400px,90%);
+
+    margin:auto;
+
+    padding:45px 0;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:35px;
+
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    flex:1;
+
+    min-width:250px;
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+}
+
+.card img{
+
+    width:45px;
+
+}
+
+.text h2{
+
+    font-size:16px;
+
+    margin-bottom:8px;
+
+}
+
+.text p{
+
+    color:#bdbdbd;
+
+    line-height:1.7;
+
+}
+
+/*=========================================
+    SOBRE
+==========================================*/
+
+.sobre{
+
+    width:100%;
+
+    padding:120px 8%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:80px;
+
+}
+
+.info{
+
+    flex:1;
+
+}
+
+.info h3{
+
+    color:#9b9b9b;
+
+    letter-spacing:2px;
+
+    margin-bottom:20px;
+
+    font-size:18px;
+
+}
+
+.info h2{
+
+    font-size:clamp(38px,5vw,60px);
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+}
+
+.info p{
+
+    color:#bdbdbd;
+
+    line-height:1.8;
+
+    font-size:17px;
+
+    max-width:650px;
+
+}
+
+.sobre img{
+
+    width:430px;
+
+}
+
+
+
+/*=========================================
+    TITULO CATEGORIAS
+==========================================*/
+
+.categoria{
+
+    text-align:center;
+
+    font-size:42px;
+
+    margin-top:100px;
+
+    margin-bottom:60px;
+
+}
+
+
+
+/*=========================================
+    CATEGORIAS
+==========================================*/
+
+.categoriasCard{
+
+    width:min(1400px,90%);
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:30px;
+
+    padding-bottom:120px;
+
+}
+
+.catCard{
+
+    background:#111;
+
+    border:1px solid #252525;
+
+    border-radius:10px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    transition:.35s;
+
+}
+
+.catCard:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#fff;
+
+}
+
+.catCard img{
+
+    width:65px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+}
+
+.catCard h2{
+
+    font-size:32px;
+
+    margin-bottom:8px;
+
+}
+
+.catCard h3{
+
+    color:#d8d8d8;
+
+    font-weight:500;
+
+    margin-bottom:18px;
+
+    padding-bottom:15px;
+
+    border-bottom:1px solid #333;
+
+}
+
+.catCard p{
+
+    color:#bdbdbd;
+
+    line-height:1.7;
+
+}
+
+
+
+/*=========================================
+    AULA EXPERIMENTAL
+==========================================*/
+
+.aula-exp{
+
+    width:100%;
+
+    padding:120px 8%;
+
+    background:#0d0d0d;
+
+    border-top:1px solid #222;
+
+    border-bottom:1px solid #222;
+
+}
+
+.textAulaExp{
+
+    max-width:800px;
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.textAulaExp h2{
+
+    font-size:clamp(38px,5vw,58px);
+
+    margin-bottom:20px;
+
+}
+
+.textAulaExp p{
+
+    color:#bdbdbd;
+
+    line-height:1.8;
+
+    margin-bottom:45px;
+
+}
+
+.textAulaExp a{
+
+    display:inline-block;
+
+    background:#fff;
+
+    color:#000;
+
+    padding:16px 35px;
+
+    border-radius:6px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.textAulaExp a:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+/*=========================================
+    FOOTER
+==========================================*/
+
+footer{
+
+    padding:70px 20px;
+
+    text-align:center;
+
+}
+
+footer img{
+
+    width:90px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+}
+
+footer p{
+
+    color:#9f9f9f;
+
+    line-height:1.8;
+
+}
+
+/*=========================================
+    RESPONSIVIDADE TABLET
+==========================================*/
+
+@media (max-width:1024px){
+
+/* HEADER */
+
+header{
+
+    padding:0 35px;
+
+}
+
+header img{
+
+    width:80px;
+
+}
+
+nav ul{
+
+    gap:18px;
+
+}
+
+.btnExp{
+
+    margin-left:15px;
+
+}
+
+.btnExp a{
+
+    padding:12px 18px;
+
+    font-size:14px;
+
+}
+
+
+/* HERO */
+
+.inicio{
+
+    width:92%;
+
+    padding:90px 0;
+
+}
+
+.inicio h1{
+
+    font-size:52px;
+
+}
+
+.inicio p{
+
+    max-width:100%;
+
+}
+
+.btns-inicio{
+
+    flex-wrap:wrap;
+
+}
+
+
+/* BENEFÍCIOS */
+
+.listOne ul{
+
+    justify-content:center;
+
+    gap:40px;
+
+}
+
+.card{
+
+    min-width:320px;
+
+    max-width:420px;
+
+}
+
+
+/* SOBRE */
+
+.sobre{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    gap:60px;
+
+    padding:90px 35px;
+
+}
+
+.info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.info p{
+
+    max-width:700px;
+
+}
+
+.sobre img{
+
+    width:320px;
+
+}
+
+
+/* CATEGORIAS */
+
+.categoria{
+
+    font-size:38px;
+
+}
+
+.categoriasCard{
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+
+/* CTA */
+
+.aula-exp{
+
+    padding:90px 35px;
+
+}
+
+.textAulaExp h2{
+
+    font-size:42px;
+
+}
+
+.textAulaExp p{
+
+    font-size:16px;
+
+}
+
+
+/* FOOTER */
+
+footer{
+
+    padding:60px 20px;
+
+}
+
+}
+
+/*=========================================
+        CELULARES
+==========================================*/
+
+@media (max-width:768px){
+
+/* HEADER */
+
+header{
+
+    height:75px;
+
+    padding:0 20px;
+
+    justify-content:space-between;
+
+}
+
+header img{
+
+    width:70px;
+
+}
+
+/* MENU */
+
+.menu-btn{
+
+    display:block;
+
+    background:none;
+
+    border:none;
+
+    color:#fff;
+
+    font-size:34px;
+
+    cursor:pointer;
+
+}
+
+nav{
+
+    display:none;
+
+    position:absolute;
+
+    top:75px;
+
+    left:0;
+
+    width:100%;
+
+    background:#000;
+
+    border-top:1px solid #222;
+
+    padding:20px 0;
+
+}
+
+nav.ativo{
+
+    display:block;
+
+    animation:menu .3s ease;
+
+}
+
+
+nav ul{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:25px;
+
+}
+/* HERO */
+
+.inicio{
+
+    width:92%;
+
+    padding:70px 0;
+
+    text-align:center;
+
+}
+
+.listText{
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+}
+
+.inicio h1{
+
+    font-size:38px;
+
+    line-height:1.15;
+
+}
+
+.inicio h1 br{
+
+    display:none;
+
+}
+
+.inicio p{
+
+    font-size:15px;
+
+}
+
+.inicio p br{
+
+    display:none;
+
+}
+
+.btns-inicio{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.btns-inicio a{
+
+    width:100%;
+
+    max-width:340px;
+
+    text-align:center;
+
+}
+
+
+/* BENEFÍCIOS */
+
+.listOne{
+
+    padding:10px 0;
+
+}
+
+.listOne ul{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.card{
+
+    width:100%;
+
+    max-width:350px;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    text-align:center;
+
+    gap:15px;
+
+}
+
+.card img{
+
+    width:45px;
+
+}
+
+.text{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.text h2{
+
+    font-size:17px;
+
+}
+
+.text p{
+
+    text-align:center;
+
+    font-size:14px;
+
+}
+
+
+/* SOBRE */
+
+.sobre{
+
+    padding:70px 20px;
+
+}
+
+.info h3{
+
+    font-size:16px;
+
+}
+
+.info h2{
+
+    font-size:34px;
+
+}
+
+.info h2 br{
+
+    display:none;
+
+}
+
+.info p{
+
+    font-size:15px;
+
+}
+
+.sobre img{
+
+    width:230px;
+
+}
+
+
+/* CATEGORIAS */
+
+.categoria{
+
+    font-size:32px;
+
+}
+
+.categoriasCard{
+
+    grid-template-columns:1fr;
+
+    gap:25px;
+
+}
+
+.catCard{
+
+    width:100%;
+
+    max-width:330px;
+
+    margin:auto;
+
+}
+
+.catCard h2{
+
+    font-size:28px;
+
+}
+
+.catCard p{
+
+    font-size:14px;
+
+}
+
+
+/* CTA */
+
+.aula-exp{
+
+    padding:70px 20px;
+
+}
+
+.textAulaExp h2{
+
+    font-size:34px;
+
+}
+
+.textAulaExp p{
+
+    font-size:15px;
+
+}
+
+
+/* FOOTER */
+
+footer img{
+
+    width:70px;
+
+}
+
+footer p{
+
+    font-size:14px;
+
+}
+
+}
+
+
+/*=========================================
+        CELULARES PEQUENOS
+==========================================*/
+
+@media (max-width:480px){
+
+header{
+
+    padding:0 15px;
+
+}
+
+.inicio{
+
+    padding:60px 0;
+
+}
+
+.inicio h1{
+
+    font-size:31px;
+
+}
+
+.inicio p{
+
+    font-size:14px;
+
+}
+
+.btns-inicio a{
+
+    font-size:14px;
+
+}
+
+.card{
+
+    max-width:300px;
+
+}
+
+.text h2{
+
+    font-size:16px;
+
+}
+
+.text p{
+
+    font-size:13px;
+
+}
+
+.info h2{
+
+    font-size:28px;
+
+}
+
+.info p{
+
+    font-size:14px;
+
+}
+
+.catCard{
+
+    max-width:290px;
+
+}
+
+.catCard h2{
+
+    font-size:24px;
+
+}
+
+.catCard h3{
+
+    font-size:14px;
+
+}
+
+.catCard p{
+
+    font-size:13px;
+
+}
+
+.textAulaExp h2{
+
+    font-size:28px;
+
+}
+
+.textAulaExp p{
+
+    font-size:14px;
+
+}
+
+}
+
+@keyframes menu{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
